@@ -7,8 +7,6 @@ function aumentar() {
         document.getElementById("numero").style.color = "red";
     }
 }
-
-
 function disminuir() {
     cuenta--;
     document.getElementById("numero").innerHTML = cuenta;
@@ -19,10 +17,10 @@ function disminuir() {
         cuenta = 0;
         document.getElementById("numero").innerHTML = cuenta;
     }
-
 }
-
 function reiniciar() {
     cuenta = 0;
-    document.getElementById("numero").innerHTML = cuenta;
+    let reinicio = document.getElementById("numero");
+    reinicio.style.color = "black";
+    reinicio.innerHTML = cuenta;
 }
